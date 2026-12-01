@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "liked-splitter"
+version = "0.1.0"
+description = "Split Spotify Liked Songs into playlists of at most 100 tracks, and keep them in step."
+requires-python = ">=3.10"
+dependencies = ["spotipy>=2.26.0", "python-dotenv>=1.0", "requests>=2.25"]
+
+[project.scripts]
+liked-splitter = "liked_splitter.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=9.2"]
+
+[tool.setuptools]
+packages = ["liked_splitter"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

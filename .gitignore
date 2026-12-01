@@ -1,0 +1,14 @@
+# Secrets and login token
+.env
+.spotify_token_cache
+
+# Personal library data written by the tool
+liked_tracks_state.json
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+.idea/
+.ruff_cache/
